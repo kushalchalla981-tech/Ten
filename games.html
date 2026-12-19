@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Play offline browser games on the Ten Rupees a Ride portal.">
+  <meta name="theme-color" content="#f28c28">
+  <title>Games | Ten Rupees a Ride</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- ==================== NAVBAR ==================== -->
+  <header class="site-header" id="site-header">
+    <nav class="nav container">
+      <a class="brand" href="index.html" aria-label="Ten Rupees a Ride home">
+        <img src="images/logo.svg" alt="" class="brand-mark" width="40" height="40">
+        <span class="brand-name">TEN RUPEES <span class="brand-accent">A RIDE</span></span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a class="nav-link" href="index.html">Home</a></li>
+        <li><a class="nav-link" href="audio.html">Audio</a></li>
+        <li><a class="nav-link" href="news.html">News</a></li>
+        <li><a class="nav-link active" href="games.html" aria-current="page">Games</a></li>
+        <li><a class="nav-link" href="videos.html">Videos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ==================== GAMES ==================== -->
+  <section class="section section-alt" id="games">
+    <div class="container">
+      <div class="section-heading">
+        <h2 class="section-title">Games for the <span class="text-accent">road.</span></h2>
+        <p class="section-lead">Pass the time with light games that work right in your browser — no internet needed.</p>
+      </div>
+
+      <div class="games-shell">
+        <div class="game-tabs" role="tablist" aria-label="Choose a game">
+          <button class="game-tab active" role="tab" aria-selected="true" aria-controls="game-tictactoe" id="tab-tictactoe" data-game-tab="tictactoe">Tic-Tac-Toe</button>
+          <button class="game-tab" role="tab" aria-selected="false" aria-controls="game-quiz" id="tab-quiz" data-game-tab="quiz">Journey Quiz</button>
+        </div>
+
+        <!-- Tic-Tac-Toe -->
+        <div class="game-panel" role="tabpanel" id="game-tictactoe" aria-labelledby="tab-tictactoe">
+          <div class="game-panel-inner">
+            <div class="game-info">
+              <h3>Tic-Tac-Toe</h3>
+              <p class="game-desc">The classic game. Play with a friend beside you, or challenge the computer.</p>
+
+              <div class="game-mode">
+                <span class="game-mode-label">Mode:</span>
+                <div class="game-mode-options">
+                  <button class="mode-btn active" id="ttt-mode-pvp" type="button">2 Players</button>
+                  <button class="mode-btn" id="ttt-mode-cpu" type="button">Vs Computer</button>
+                </div>
+              </div>
+
+              <div class="ttt-status" id="ttt-status" aria-live="polite">Player X's turn</div>
+
+              <div class="ttt-score">
+                <div class="score-box">
+                  <span class="score-label">X</span>
+                  <span class="score-value" id="score-x">0</span>
+                </div>
+                <div class="score-box">
+                  <span class="score-label">Draws</span>
+                  <span class="score-value" id="score-draw">0</span>
+                </div>
+                <div class="score-box">
+                  <span class="score-label">O</span>
+                  <span class="score-value" id="score-o">0</span>
+                </div>
+              </div>
+
+              <button class="btn btn-secondary btn-small" id="ttt-restart" type="button">Restart round</button>
+              <button class="btn btn-ghost btn-small" id="ttt-reset-scores" type="button">Reset scores</button>
+            </div>
+
+            <div class="game-board-wrap">
+              <div class="ttt-board" id="ttt-board">
+                <button class="ttt-cell" data-cell="0" aria-label="Cell 1" type="button"></button>
+                <button class="ttt-cell" data-cell="1" aria-label="Cell 2" type="button"></button>
+                <button class="ttt-cell" data-cell="2" aria-label="Cell 3" type="button"></button>
+                <button class="ttt-cell" data-cell="3" aria-label="Cell 4" type="button"></button>
+                <button class="ttt-cell" data-cell="4" aria-label="Cell 5" type="button"></button>
+                <button class="ttt-cell" data-cell="5" aria-label="Cell 6" type="button"></button>
+                <button class="ttt-cell" data-cell="6" aria-label="Cell 7" type="button"></button>
+                <button class="ttt-cell" data-cell="7" aria-label="Cell 8" type="button"></button>
+                <button class="ttt-cell" data-cell="8" aria-label="Cell 9" type="button"></button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quiz -->
+        <div class="game-panel" role="tabpanel" id="game-quiz" aria-labelledby="tab-quiz" hidden>
+          <div class="game-panel-inner quiz-panel-inner">
+            <div class="game-info">
+              <h3>Journey Quiz</h3>
+              <p class="game-desc">Test your travel and general knowledge. Pick an answer and see how you score.</p>
+              <div class="quiz-meta">
+                <span class="quiz-progress-pill" id="quiz-progress">Question 1 / 5</span>
+                <span class="quiz-score-pill" id="quiz-score">Score: 0</span>
+              </div>
+            </div>
+
+            <div class="quiz-card">
+              <div id="quiz-question-wrap">
+                <p class="quiz-question" id="quiz-question">Loading question...</p>
+                <div class="quiz-options" id="quiz-options">
+                  <!-- Rendered by JavaScript -->
+                </div>
+                <p class="quiz-feedback" id="quiz-feedback" aria-live="polite"></p>
+                <div class="quiz-actions">
+                  <button class="btn btn-primary btn-small" id="quiz-next" type="button" disabled>Next question</button>
+                  <button class="btn btn-ghost btn-small" id="quiz-restart" type="button">Restart quiz</button>
+                </div>
+              </div>
+
+              <div class="quiz-result" id="quiz-result" hidden>
+                <div class="quiz-result-icon" aria-hidden="true">🎉</div>
+                <h4 id="quiz-result-title">Quiz complete!</h4>
+                <p class="quiz-result-score" id="quiz-result-score"></p>
+                <p class="quiz-result-message" id="quiz-result-message"></p>
+                <button class="btn btn-primary" id="quiz-play-again" type="button">Play again</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="footer-brand-mark">
+          <img src="images/logo.svg" alt="" width="36" height="36">
+          <span class="brand-name">TEN RUPEES <span class="brand-accent">A RIDE</span></span>
+        </div>
+        <p class="footer-tagline">Your Journey. Your Entertainment.</p>
+        <p class="footer-desc">An offline onboard entertainment and information portal for train passengers — made as an ASIP college project.</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Sections</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="audio.html">Audio</a></li>
+          <li><a href="news.html">News</a></li>
+          <li><a href="games.html">Games</a></li>
+          <li><a href="videos.html">Videos</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-note">
+        <h4>Offline Portal</h4>
+        <p>This website is designed to run on a local onboard server. No login, no app, no mobile internet required for local content.</p>
+        <p class="footer-pill"><span class="offline-dot"></span>Local network only</p>
+        <p class="footer-access" id="network-url">Phone URL: start server to see your network address</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 Ten Rupees a Ride — ASIP Project. For educational/demo use.</p>
+      <p class="footer-small">Made with HTML, CSS, JavaScript &amp; Python.</p>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top" type="button">↑</button>
+
+  <script src="js/content-data.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

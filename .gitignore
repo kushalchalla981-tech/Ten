@@ -1,0 +1,11 @@
+﻿# OS / editor
+.DS_Store
+Thumbs.db
+*.log
+
+# Audio and video files (keep folders, not media files)
+audio/*
+!audio/.gitkeep
+
+videos/*
+!videos/.gitkeep

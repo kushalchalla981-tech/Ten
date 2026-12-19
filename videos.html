@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Watch locally stored videos on the Ten Rupees a Ride offline portal.">
+  <meta name="theme-color" content="#f28c28">
+  <title>Videos | Ten Rupees a Ride</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- ==================== NAVBAR ==================== -->
+  <header class="site-header" id="site-header">
+    <nav class="nav container">
+      <a class="brand" href="index.html" aria-label="Ten Rupees a Ride home">
+        <img src="images/logo.svg" alt="" class="brand-mark" width="40" height="40">
+        <span class="brand-name">TEN RUPEES <span class="brand-accent">A RIDE</span></span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a class="nav-link" href="index.html">Home</a></li>
+        <li><a class="nav-link" href="audio.html">Audio</a></li>
+        <li><a class="nav-link" href="news.html">News</a></li>
+        <li><a class="nav-link" href="games.html">Games</a></li>
+        <li><a class="nav-link active" href="videos.html" aria-current="page">Videos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ==================== VIDEOS ==================== -->
+  <section class="section" id="videos">
+    <div class="container">
+      <div class="section-heading">
+        <h2 class="section-title">Films for the <span class="text-accent">ride.</span></h2>
+        <p class="section-lead">Watch locally stored videos from the onboard server. No internet connection required.</p>
+      </div>
+
+      <div class="video-layout">
+        <div class="video-player-card">
+          <div class="video-frame">
+            <video id="video-element" controls preload="metadata" playsinline controlsList="nodownload noplaybackrate noremoteplayback" disablepictureinpicture>
+              <p>Your browser does not support the video tag. Please use a modern browser.</p>
+            </video>
+            <div class="video-placeholder" id="video-placeholder">
+              <div class="video-placeholder-inner">
+                <div class="empty-icon" aria-hidden="true">▶</div>
+                <h3>No video selected</h3>
+                <p>Select a video from the list to start watching. Videos play from the local onboard server.</p>
+              </div>
+            </div>
+          </div>
+          <div class="video-meta">
+            <p class="player-label">Now watching</p>
+            <h3 class="video-title" id="video-title">No video selected</h3>
+            <p class="video-desc" id="video-desc">Choose a local video from the list on the right.</p>
+          </div>
+        </div>
+
+        <div class="video-list-card">
+          <div class="playlist-header">
+            <h3>Videos</h3>
+            <span class="playlist-count" id="video-count">0 videos</span>
+          </div>
+          <ul class="video-list" id="video-list" aria-label="Available videos">
+            <!-- Rendered by JavaScript -->
+          </ul>
+          <div class="empty-state" id="video-empty">
+            <div class="empty-icon" aria-hidden="true">🎬</div>
+            <h4>No videos available</h4>
+            <p>There are no video files loaded right now. Add local video files (like <code>.mp4</code>) to the <code>videos/</code> folder and list them in <code>js/content-data.js</code>.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="footer-brand-mark">
+          <img src="images/logo.svg" alt="" width="36" height="36">
+          <span class="brand-name">TEN RUPEES <span class="brand-accent">A RIDE</span></span>
+        </div>
+        <p class="footer-tagline">Your Journey. Your Entertainment.</p>
+        <p class="footer-desc">An offline onboard entertainment and information portal for train passengers — made as an ASIP college project.</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Sections</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="audio.html">Audio</a></li>
+          <li><a href="news.html">News</a></li>
+          <li><a href="games.html">Games</a></li>
+          <li><a href="videos.html">Videos</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-note">
+        <h4>Offline Portal</h4>
+        <p>This website is designed to run on a local onboard server. No login, no app, no mobile internet required for local content.</p>
+        <p class="footer-pill"><span class="offline-dot"></span>Local network only</p>
+        <p class="footer-access" id="network-url">Phone URL: start server to see your network address</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 Ten Rupees a Ride — ASIP Project. For educational/demo use.</p>
+      <p class="footer-small">Made with HTML, CSS, JavaScript &amp; Python.</p>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top" type="button">↑</button>
+
+  <script src="js/content-data.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

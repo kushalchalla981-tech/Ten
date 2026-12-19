@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ten Rupees a Ride - Offline entertainment and information portal for train passengers.">
+  <meta name="theme-color" content="#f28c28">
+  <title>Ten Rupees a Ride | Offline Passenger Entertainment</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- ==================== NAVBAR ==================== -->
+  <header class="site-header" id="site-header">
+    <nav class="nav container">
+      <a class="brand" href="index.html" aria-label="Ten Rupees a Ride home">
+        <img src="images/logo.svg" alt="" class="brand-mark" width="40" height="40">
+        <span class="brand-name">TEN RUPEES <span class="brand-accent">A RIDE</span></span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a class="nav-link active" href="index.html" aria-current="page">Home</a></li>
+        <li><a class="nav-link" href="audio.html">Audio</a></li>
+        <li><a class="nav-link" href="news.html">News</a></li>
+        <li><a class="nav-link" href="games.html">Games</a></li>
+        <li><a class="nav-link" href="videos.html">Videos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ==================== HERO / HOME ==================== -->
+  <main id="home" class="hero">
+    <div class="hero-bg" aria-hidden="true">
+      <div class="hero-glow hero-glow-a"></div>
+      <div class="hero-glow hero-glow-b"></div>
+      <div class="hero-rail"></div>
+    </div>
+
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <h1 class="hero-title">
+          Your Journey.
+          <span class="hero-title-accent">Your Entertainment.</span>
+        </h1>
+        <p class="hero-lead">
+          Welcome aboard <strong>Ten Rupees a Ride</strong> — a local entertainment
+          and information portal made for train passengers. Connect to the onboard
+          Wi-Fi, open this page in your browser, and enjoy music, news, games, and
+          videos with <strong>no mobile internet needed</strong>.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#featured">Explore Content</a>
+          <a class="btn btn-secondary" href="#about-portal">How It Works</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-value">₹10</span>
+            <span class="stat-label">Per ride</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">0</span>
+            <span class="stat-label">Apps to install</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">100%</span>
+            <span class="stat-label">Offline local</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="hero-card">
+          <div class="hero-card-top">
+            <div class="hero-card-dots">
+              <span></span><span></span><span></span>
+            </div>
+            <span class="hero-card-badge">LIVE ONBOARD</span>
+          </div>
+          <div class="hero-card-screen">
+            <div class="screen-route">
+              <span class="screen-route-dot"></span>
+              <span class="screen-route-line"></span>
+              <span class="screen-route-dot screen-route-dot-end"></span>
+              <span class="screen-route-label">Your train. Your time.</span>
+            </div>
+            <div class="screen-now-playing">
+              <div class="screen-eq">
+                <span></span><span></span><span></span><span></span><span></span>
+              </div>
+              <div>
+                <p class="screen-now-label">Now available</p>
+                <p class="screen-now-title">Music • News • Games • Videos</p>
+              </div>
+            </div>
+            <div class="screen-tiles">
+              <div class="screen-tile"><span class="tile-icon">♪</span><span>Audio</span></div>
+              <div class="screen-tile"><span class="tile-icon">📰</span><span>News</span></div>
+              <div class="screen-tile"><span class="tile-icon">🎮</span><span>Games</span></div>
+              <div class="screen-tile"><span class="tile-icon">▶</span><span>Video</span></div>
+            </div>
+          </div>
+          <div class="hero-card-footer">
+            <span class="offline-pill">
+              <span class="offline-dot"></span>
+              Works without internet
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ==================== ABOUT / HOW IT WORKS ==================== -->
+  <section class="section section-alt" id="about-portal">
+    <div class="container">
+      <div class="section-heading">
+        <h2 class="section-title">Built for the <span class="text-accent">journey.</span></h2>
+        <p class="section-lead">
+          This portal runs on a local server inside the train. Your phone connects
+          to the train Wi-Fi and loads the website through a browser — simple, fast,
+          and offline.
+        </p>
+      </div>
+
+      <div class="steps-grid">
+        <article class="step-card">
+          <div class="step-number">1</div>
+          <h3>Connect to Wi-Fi</h3>
+          <p>Join the onboard Wi-Fi network from your phone or laptop. No mobile data required.</p>
+        </article>
+        <article class="step-card">
+          <div class="step-number">2</div>
+          <h3>Open the portal</h3>
+          <p>Type the portal address in your browser. The page loads from the local server on the train.</p>
+        </article>
+        <article class="step-card">
+          <div class="step-number">3</div>
+          <h3>Enjoy the ride</h3>
+          <p>Listen, read, play, and watch — all from locally stored content, even when the internet is gone.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+  <!-- ==================== FEATURED / CATEGORIES ==================== -->
+  <section class="section" id="featured">
+    <div class="container">
+      <div class="section-heading section-heading-row">
+        <div>
+          <h2 class="section-title">Choose what travels <span class="text-accent">with you.</span></h2>
+          <p class="section-lead">Something for every mood — a song, a story, a quick game, or a video for the road.</p>
+        </div>
+      </div>
+
+      <div class="category-grid">
+        <a class="category-card" href="audio.html">
+          <div class="category-icon-wrap">
+            <svg class="category-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M9 18V5l12-2v13"></path>
+              <circle cx="7" cy="18" r="2"></circle>
+              <circle cx="19" cy="16" r="2"></circle>
+            </svg>
+          </div>
+          <h3>Audio</h3>
+          <p>Music and audio tracks stored locally for smooth, buffer-free listening.</p>
+          <span class="category-link">Listen now <span aria-hidden="true">→</span></span>
+        </a>
+
+        <a class="category-card" href="news.html">
+          <div class="category-icon-wrap">
+            <svg class="category-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 22h14a2 2 0 0 0 2-2V7l-5-5H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2z"></path>
+              <path d="M14 2v4a2 2 0 0 0 2 2h4"></path>
+              <path d="M8 13h8M8 17h6"></path>
+            </svg>
+          </div>
+          <h3>News &amp; Info</h3>
+          <p>Quick reads, travel tips, and sample news you can access without signal.</p>
+          <span class="category-link">Read now <span aria-hidden="true">→</span></span>
+        </a>
+
+        <a class="category-card" href="games.html">
+          <div class="category-icon-wrap">
+            <svg class="category-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="7" width="20" height="12" rx="4"></rect>
+              <path d="M7 13h4M9 11v4M16 12h.01M18.5 14h.01"></path>
+            </svg>
+          </div>
+          <h3>Games</h3>
+          <p>Light browser games that run instantly — no download, no internet.</p>
+          <span class="category-link">Play now <span aria-hidden="true">→</span></span>
+        </a>
+
+        <a class="category-card" href="videos.html">
+          <div class="category-icon-wrap">
+            <svg class="category-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="4" width="20" height="14" rx="3"></rect>
+              <path d="M10 9l5 2.5-5 2.5z" fill="currentColor" stroke="none"></path>
+              <path d="M8 20h8"></path>
+            </svg>
+          </div>
+          <h3>Videos</h3>
+          <p>Watch locally stored videos from the onboard server on your own device.</p>
+          <span class="category-link">Watch now <span aria-hidden="true">→</span></span>
+        </a>
+      </div>
+
+      <!-- Featured picks -->
+      <div class="featured-block">
+        <div class="featured-header">
+          <h3 class="featured-title">Featured on this ride</h3>
+          <p class="featured-sub">Hand-picked for a comfortable journey.</p>
+        </div>
+        <div class="featured-grid">
+          <button class="feature-card" data-jump="audio" data-track="0" aria-label="Play Station Chime audio">
+            <span class="feature-tag">Audio</span>
+            <h4>Station Chime</h4>
+            <p>A short, cheerful jingle to set the mood for your journey.</p>
+            <span class="feature-cta">Play track →</span>
+          </button>
+          <button class="feature-card" data-jump="news" data-news="0" aria-label="Read Railway Travel Tips">
+            <span class="feature-tag">News &amp; Info</span>
+            <h4>Railway Travel Tips</h4>
+            <p>Simple tips to make long train journeys safer and more comfortable.</p>
+            <span class="feature-cta">Read article →</span>
+          </button>
+          <button class="feature-card" data-jump="games" data-game="tictactoe" aria-label="Play Tic-Tac-Toe">
+            <span class="feature-tag">Game</span>
+            <h4>Tic-Tac-Toe</h4>
+            <p>A quick classic you can play solo or with a fellow passenger.</p>
+            <span class="feature-cta">Play game →</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="footer-brand-mark">
+          <img src="images/logo.svg" alt="" width="36" height="36">
+          <span class="brand-name">TEN RUPEES <span class="brand-accent">A RIDE</span></span>
+        </div>
+        <p class="footer-tagline">Your Journey. Your Entertainment.</p>
+        <p class="footer-desc">An offline onboard entertainment and information portal for train passengers — made as an ASIP college project.</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Sections</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="audio.html">Audio</a></li>
+          <li><a href="news.html">News</a></li>
+          <li><a href="games.html">Games</a></li>
+          <li><a href="videos.html">Videos</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-note">
+        <h4>Offline Portal</h4>
+        <p>This website is designed to run on a local onboard server. No login, no app, no mobile internet required for local content.</p>
+        <p class="footer-pill"><span class="offline-dot"></span>Local network only</p>
+        <p class="footer-access" id="network-url">Phone URL: start server to see your network address</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 Ten Rupees a Ride — ASIP Project. For educational/demo use.</p>
+      <p class="footer-small">Made with HTML, CSS, JavaScript &amp; Python.</p>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top" type="button">↑</button>
+
+  <script src="js/content-data.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

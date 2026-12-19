@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Read local news and travel information on the Ten Rupees a Ride offline portal.">
+  <meta name="theme-color" content="#f28c28">
+  <title>News & Info | Ten Rupees a Ride</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- ==================== NAVBAR ==================== -->
+  <header class="site-header" id="site-header">
+    <nav class="nav container">
+      <a class="brand" href="index.html" aria-label="Ten Rupees a Ride home">
+        <img src="images/logo.svg" alt="" class="brand-mark" width="40" height="40">
+        <span class="brand-name">TEN RUPEES <span class="brand-accent">A RIDE</span></span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a class="nav-link" href="index.html">Home</a></li>
+        <li><a class="nav-link" href="audio.html">Audio</a></li>
+        <li><a class="nav-link active" href="news.html" aria-current="page">News</a></li>
+        <li><a class="nav-link" href="games.html">Games</a></li>
+        <li><a class="nav-link" href="videos.html">Videos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ==================== NEWS ==================== -->
+  <section class="section" id="news">
+    <div class="container">
+      <div class="section-heading section-heading-row">
+        <div>
+          <h2 class="section-title">News and <span class="text-accent">information.</span></h2>
+          <p class="section-lead">Quick reads for your journey. All content is stored locally on this portal.</p>
+        </div>
+        <div class="sample-badge" aria-label="Sample content notice">
+          <span class="sample-badge-dot"></span>
+          Sample content for demo
+        </div>
+      </div>
+
+      <div class="news-layout">
+        <div class="news-list" id="news-list" aria-label="News articles">
+          <!-- Rendered by JavaScript -->
+        </div>
+
+        <article class="news-reader" id="news-reader" aria-live="polite">
+          <div class="news-reader-empty" id="news-reader-empty">
+            <div class="empty-icon" aria-hidden="true">📰</div>
+            <h3>Select an article</h3>
+            <p>Pick a story from the list to read it here.</p>
+          </div>
+          <div class="news-reader-content" id="news-reader-content" hidden>
+            <p class="news-reader-meta">
+              <span class="news-tag" id="news-reader-tag">Info</span>
+              <span class="news-reader-source" id="news-reader-source">Sample content</span>
+            </p>
+            <h3 class="news-reader-title" id="news-reader-title"></h3>
+            <p class="news-reader-date" id="news-reader-date"></p>
+            <div class="news-reader-body" id="news-reader-body"></div>
+            <p class="news-reader-note">This is sample/demo content stored locally for the ASIP project. It is not live news.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="footer-brand-mark">
+          <img src="images/logo.svg" alt="" width="36" height="36">
+          <span class="brand-name">TEN RUPEES <span class="brand-accent">A RIDE</span></span>
+        </div>
+        <p class="footer-tagline">Your Journey. Your Entertainment.</p>
+        <p class="footer-desc">An offline onboard entertainment and information portal for train passengers — made as an ASIP college project.</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Sections</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="audio.html">Audio</a></li>
+          <li><a href="news.html">News</a></li>
+          <li><a href="games.html">Games</a></li>
+          <li><a href="videos.html">Videos</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-note">
+        <h4>Offline Portal</h4>
+        <p>This website is designed to run on a local onboard server. No login, no app, no mobile internet required for local content.</p>
+        <p class="footer-pill"><span class="offline-dot"></span>Local network only</p>
+        <p class="footer-access" id="network-url">Phone URL: start server to see your network address</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 Ten Rupees a Ride — ASIP Project. For educational/demo use.</p>
+      <p class="footer-small">Made with HTML, CSS, JavaScript &amp; Python.</p>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top" type="button">↑</button>
+
+  <script src="js/content-data.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
