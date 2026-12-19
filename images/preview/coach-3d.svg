@@ -1,0 +1,86 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="760" viewBox="0 0 1400 760" role="img" aria-label="3D style coach portal illustration">
+  <defs>
+    <style>
+      .cap{font:600 14px 'Segoe UI',Arial,sans-serif; fill:#d8c7a2; letter-spacing:2px;}
+      .t{font:400 42px Georgia,serif; fill:#f5efe6;}
+      .s{font:400 16px 'Segoe UI',Arial,sans-serif; fill:#b8b2a8;}
+    </style>
+    <linearGradient id="floor" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#2a2826"/>
+      <stop offset="100%" stop-color="#141312"/>
+    </linearGradient>
+  </defs>
+  <rect width="1400" height="760" fill="#141312"/>
+  <text x="70" y="70" class="cap">3D CONCEPT VIEW</text>
+  <text x="70" y="118" class="t">Onboard portal, inside the coach</text>
+  <text x="70" y="150" class="s">A simple local server streams portal content to passenger devices over coach Wi-Fi.</text>
+
+  <!-- floor -->
+  <ellipse cx="700" cy="560" rx="520" ry="150" fill="url(#floor)" stroke="#3a3733"/>
+
+  <!-- coach body (isometric-ish) -->
+  <g transform="translate(220 210)">
+    <!-- side -->
+    <polygon points="0,180 420,60 860,180 440,320" fill="#232220" stroke="#5a554d"/>
+    <!-- top -->
+    <polygon points="0,180 420,60 420,0 0,120" fill="#2b2927" stroke="#5a554d"/>
+    <!-- front -->
+    <polygon points="420,60 860,180 860,120 420,0" fill="#1d1c1a" stroke="#5a554d"/>
+    <!-- windows -->
+    <g fill="#3a4a52" stroke="#8aa0a8" stroke-opacity="0.6">
+      <polygon points="70,160 150,136 150,96 70,120"/>
+      <polygon points="190,126 270,102 270,62 190,86"/>
+      <polygon points="310,92 390,68 390,28 310,52"/>
+      <polygon points="470,86 560,112 560,72 470,46"/>
+      <polygon points="590,120 680,146 680,106 590,80"/>
+      <polygon points="710,154 790,176 790,136 710,114"/>
+    </g>
+    <!-- door -->
+    <polygon points="430,286 500,266 500,150 430,170" fill="#2a2826" stroke="#6a665f"/>
+    <!-- wheels -->
+    <ellipse cx="160" cy="292" rx="42" ry="18" fill="#111"/>
+    <ellipse cx="160" cy="286" rx="30" ry="11" fill="#3a3733"/>
+    <ellipse cx="700" cy="292" rx="42" ry="18" fill="#111"/>
+    <ellipse cx="700" cy="286" rx="30" ry="11" fill="#3a3733"/>
+    <!-- server box -->
+    <g transform="translate(560 190)">
+      <polygon points="0,40 70,20 140,40 70,60" fill="#3a3733" stroke="#c8a45d"/>
+      <polygon points="0,40 70,60 70,100 0,80" fill="#2a2826" stroke="#c8a45d"/>
+      <polygon points="70,60 140,40 140,80 70,100" fill="#1d1c1a" stroke="#c8a45d"/>
+      <text x="42" y="52" font-family="Segoe UI,Arial" font-size="12" fill="#d8c7a2">SERVER</text>
+      <circle cx="30" cy="72" r="3" fill="#8fb28f">
+        <animate attributeName="opacity" values="0.3;1;0.3" dur="1.2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="42" cy="76" r="3" fill="#8fb28f">
+        <animate attributeName="opacity" values="0.3;1;0.3" dur="1.2s" begin="0.3s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+  </g>
+
+  <!-- floating devices -->
+  <g transform="translate(980 290)">
+    <rect x="0" y="0" rx="18" width="120" height="210" fill="#1d1c1a" stroke="#6a665f"/>
+    <rect x="10" y="24" rx="10" width="100" height="160" fill="#161514"/>
+    <text x="25" y="75" font-family="Georgia,serif" font-size="14" fill="#f5efe6">Ten Rupees</text>
+    <text x="25" y="95" font-family="Georgia,serif" font-size="14" fill="#c8a45d">a Ride</text>
+    <rect x="22" y="120" rx="2" width="76" height="18" fill="#232220"/>
+    <rect x="22" y="145" rx="2" width="76" height="18" fill="#232220"/>
+    <animateTransform attributeName="transform" type="translate" values="980 290; 980 278; 980 290" dur="3s" repeatCount="indefinite"/>
+  </g>
+  <g transform="translate(1120 360)">
+    <rect x="0" y="0" rx="12" width="170" height="120" fill="#1d1c1a" stroke="#6a665f"/>
+    <rect x="10" y="10" rx="6" width="150" height="90" fill="#161514"/>
+    <text x="35" y="58" font-family="Segoe UI,Arial" font-size="14" fill="#d8c7a2">Local Portal</text>
+    <text x="35" y="80" font-family="Segoe UI,Arial" font-size="12" fill="#b8b2a8">Playing video...</text>
+    <animateTransform attributeName="transform" type="translate" values="1120 360; 1120 350; 1120 360" dur="3.4s" repeatCount="indefinite"/>
+  </g>
+
+  <!-- signal arcs -->
+  <g stroke="#c8a45d" fill="none" stroke-width="2">
+    <path d="M860 430 C900 400, 940 390, 980 390" stroke-opacity="0.25"/>
+    <path d="M860 430 C920 420, 980 430, 1040 450" stroke-opacity="0.18"/>
+    <path d="M860 430 C930 460, 1010 500, 1110 500" stroke-opacity="0.12"/>
+  </g>
+  <circle cx="930" cy="402" r="4" fill="#c8a45d"><animate attributeName="opacity" values="0;1;0" dur="1.8s" repeatCount="indefinite"/></circle>
+  <circle cx="1000" cy="448" r="4" fill="#c8a45d"><animate attributeName="opacity" values="0;1;0" dur="1.8s" begin="0.5s" repeatCount="indefinite"/></circle>
+</svg>

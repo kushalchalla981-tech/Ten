@@ -1,4 +1,4 @@
-﻿<div align="center">
+<div align="center">
 
 # Ten Rupees a Ride
 
@@ -6,6 +6,30 @@
 
 **A local Wi-Fi portal that brings audio, reading, games, and video to passengers' own phones — with no app, no login, and no mobile internet required.**
 
+</div>
+
+<br/>
+
+<img src="images/banner.svg" alt="Ten Rupees a Ride banner" width="100%" />
+
+---
+
+## Visual preview
+
+<div align="center">
+  <img src="images/preview/portal-preview.svg" alt="Portal preview snapshot" width="100%" />
+</div>
+
+### Live flow (motion)
+
+<div align="center">
+  <img src="images/preview/flow-motion.svg" alt="Animated flow showing phone, local Wi-Fi server, and portal content" width="100%" />
+</div>
+
+### 3D concept view
+
+<div align="center">
+  <img src="images/preview/coach-3d.svg" alt="3D concept view of onboard portal inside a train coach" width="100%" />
 </div>
 
 ---

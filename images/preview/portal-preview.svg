@@ -1,0 +1,70 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" role="img" aria-label="Portal preview snapshot">
+  <defs>
+    <style>
+      .h{font:400 54px Georgia,serif; fill:#f5efe6;}
+      .h2{font:italic 400 54px Georgia,serif; fill:#f5efe6;}
+      .p{font:400 20px 'Segoe UI',Arial,sans-serif; fill:#cfc6b8;}
+      .label{font:600 14px 'Segoe UI',Arial,sans-serif; fill:#d8c7a2; letter-spacing:2px;}
+      .cardt{font:400 30px Georgia,serif; fill:#f3efe8;}
+      .cardp{font:400 16px 'Segoe UI',Arial,sans-serif; fill:#b8b2a8;}
+    </style>
+  </defs>
+  <rect width="1400" height="900" fill="#141312"/>
+  <rect x="40" y="40" rx="8" width="1320" height="820" fill="#171614" stroke="#2f2d2a"/>
+  <!-- top nav -->
+  <rect x="40" y="40" rx="8" width="1320" height="84" fill="#1b1a18"/>
+  <text x="90" y="92" font-family="Segoe UI,Arial" font-size="20" font-weight="700" letter-spacing="4" fill="#f3efe8">TEN RUPEES</text>
+  <text x="270" y="92" font-family="Segoe UI,Arial" font-size="20" font-weight="700" letter-spacing="4" fill="#c8a45d">A RIDE</text>
+  <text x="900" y="92" class="p">Home</text><text x="980" y="92" class="p">Audio</text><text x="1065" y="92" class="p">News</text><text x="1145" y="92" class="p">Games</text><text x="1235" y="92" class="p">Videos</text>
+  <!-- hero -->
+  <text x="100" y="240" class="h">Your Journey.</text>
+  <text x="100" y="305" class="h2">Your Entertainment.</text>
+  <text x="100" y="360" class="p">A local onboard portal for music, reading, games, and videos.</text>
+  <text x="100" y="390" class="p">No app. No login. No mobile internet required.</text>
+  <rect x="100" y="440" rx="2" width="180" height="52" fill="#c8a45d"/>
+  <text x="138" y="473" font-family="Segoe UI,Arial" font-size="16" font-weight="700" fill="#1a1713">Explore Content</text>
+  <rect x="300" y="440" rx="2" width="170" height="52" fill="none" stroke="#6a665f"/>
+  <text x="340" y="473" font-family="Segoe UI,Arial" font-size="16" font-weight="600" fill="#f3efe8">How it works</text>
+  <!-- cards -->
+  <g transform="translate(100 560)">
+    <rect rx="2" width="270" height="220" fill="#1b1a18" stroke="#33302c"/>
+    <text x="28" y="55" class="label">AUDIO</text>
+    <text x="28" y="100" class="cardt">Listen</text>
+    <text x="28" y="140" class="cardp">Play local music and</text>
+    <text x="28" y="164" class="cardp">audio on your phone.</text>
+  </g>
+  <g transform="translate(390 560)">
+    <rect rx="2" width="270" height="220" fill="#1b1a18" stroke="#33302c"/>
+    <text x="28" y="55" class="label">NEWS</text>
+    <text x="28" y="100" class="cardt">Read</text>
+    <text x="28" y="140" class="cardp">Local info and travel</text>
+    <text x="28" y="164" class="cardp">reading, offline.</text>
+  </g>
+  <g transform="translate(680 560)">
+    <rect rx="2" width="270" height="220" fill="#1b1a18" stroke="#33302c"/>
+    <text x="28" y="55" class="label">GAMES</text>
+    <text x="28" y="100" class="cardt">Play</text>
+    <text x="28" y="140" class="cardp">Quick browser games</text>
+    <text x="28" y="164" class="cardp">for the journey.</text>
+  </g>
+  <g transform="translate(970 560)">
+    <rect rx="2" width="290" height="220" fill="#1b1a18" stroke="#33302c"/>
+    <text x="28" y="55" class="label">VIDEOS</text>
+    <text x="28" y="100" class="cardt">Watch</text>
+    <text x="28" y="140" class="cardp">Local videos served</text>
+    <text x="28" y="164" class="cardp">from onboard server.</text>
+  </g>
+  <!-- right preview panel -->
+  <g transform="translate(900 170)">
+    <rect rx="4" width="360" height="320" fill="#1d1c1a" stroke="#3a3733"/>
+    <rect x="0" y="0" rx="4" width="360" height="48" fill="#232220"/>
+    <circle cx="28" cy="24" r="6" fill="#8a6a55"/><circle cx="48" cy="24" r="6" fill="#a08a5a"/><circle cx="68" cy="24" r="6" fill="#6f8a72"/>
+    <text x="220" y="29" class="label">LIVE ONBOARD</text>
+    <line x1="50" y1="120" x2="310" y2="120" stroke="#8f7a52" stroke-width="2"/>
+    <circle cx="50" cy="120" r="8" fill="#c8a45d"/><circle cx="310" cy="120" r="8" fill="#d8d2c8"/>
+    <text x="120" y="155" font-family="Georgia,serif" font-size="18" fill="#b9b2a8" font-style="italic">Your train. Your time.</text>
+    <rect x="28" y="190" rx="2" width="304" height="90" fill="#211f1d" stroke="#34312d"/>
+    <text x="55" y="228" class="label">NOW AVAILABLE</text>
+    <text x="55" y="258" font-family="Georgia,serif" font-size="22" fill="#efeae1">Music • News • Games • Videos</text>
+  </g>
+</svg>

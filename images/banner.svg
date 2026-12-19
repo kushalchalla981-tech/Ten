@@ -1,0 +1,56 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="720" viewBox="0 0 1600 720" role="img" aria-label="Ten Rupees a Ride banner">
+  <defs>
+    <style>
+      .title{font:700 92px Georgia, 'Times New Roman', serif; fill:#f5efe6;}
+      .sub{font:500 30px 'Segoe UI', Arial, sans-serif; fill:#d8c7a2;}
+      .tag{font:600 20px 'Segoe UI', Arial, sans-serif; fill:#1a1713; letter-spacing:2px;}
+      .small{font:400 24px 'Segoe UI', Arial, sans-serif; fill:#cfc6b8;}
+    </style>
+    <filter id="glow"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1600" height="720" fill="#141312"/>
+  <g stroke="#c8a45d" stroke-opacity="0.08">
+    <path d="M0 720L720 0M-100 100L100 -100M620 820L820 620M1200 0v720M1300 0v720M1400 0v720M1500 0v720" fill="none"/>
+  </g>
+  <g stroke="#c8a45d" stroke-opacity="0.12" fill="none">
+    <circle cx="1220" cy="360" r="220"/>
+    <circle cx="1220" cy="360" r="300"/>
+    <circle cx="1220" cy="360" r="380"/>
+  </g>
+  <rect x="90" y="90" rx="2" width="240" height="44" fill="#c8a45d"/>
+  <text x="118" y="120" class="tag">OFFLINE PASSENGER PORTAL</text>
+  <text x="90" y="260" class="title">Ten Rupees</text>
+  <text x="90" y="360" class="title">a Ride</text>
+  <text x="92" y="430" class="sub">Your Journey. Your Entertainment.</text>
+  <text x="92" y="500" class="small">Connect to local Wi-Fi. Open a browser. Enjoy audio, news, games, and videos.</text>
+  <text x="92" y="540" class="small">No app. No login. No mobile internet required for local content.</text>
+  <!-- phone mock -->
+  <g transform="translate(980 120)">
+    <rect x="0" y="0" rx="36" width="290" height="500" fill="#1d1c1a" stroke="#5a554d" stroke-width="2"/>
+    <rect x="16" y="52" rx="18" width="258" height="410" fill="#161514" stroke="#3a3733"/>
+    <rect x="120" y="20" rx="6" width="50" height="8" fill="#5a554d"/>
+    <text x="40" y="110" font-family="Georgia,serif" font-size="28" fill="#f5efe6">Your Journey.</text>
+    <text x="40" y="145" font-family="Georgia,serif" font-size="28" fill="#c8a45d" font-style="italic">Your Entertainment.</text>
+    <rect x="40" y="180" rx="2" width="210" height="56" fill="#211f1d" stroke="#3a3733"/>
+    <text x="58" y="214" font-family="Segoe UI,Arial" font-size="16" fill="#d8c7a2">♪  Audio</text>
+    <rect x="40" y="248" rx="2" width="210" height="56" fill="#211f1d" stroke="#3a3733"/>
+    <text x="58" y="282" font-family="Segoe UI,Arial" font-size="16" fill="#d8c7a2">📰  News &amp; Info</text>
+    <rect x="40" y="316" rx="2" width="210" height="56" fill="#211f1d" stroke="#3a3733"/>
+    <text x="58" y="350" font-family="Segoe UI,Arial" font-size="16" fill="#d8c7a2">🎮  Games</text>
+    <rect x="40" y="384" rx="2" width="210" height="56" fill="#211f1d" stroke="#3a3733"/>
+    <text x="58" y="418" font-family="Segoe UI,Arial" font-size="16" fill="#d8c7a2">▶  Videos</text>
+  </g>
+  <!-- motion dots -->
+  <g filter="url(#glow)">
+    <circle cx="90" cy="610" r="6" fill="#c8a45d">
+      <animate attributeName="opacity" values="0.2;1;0.2" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="120" cy="610" r="6" fill="#c8a45d">
+      <animate attributeName="opacity" values="0.2;1;0.2" dur="2s" begin="0.3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="150" cy="610" r="6" fill="#c8a45d">
+      <animate attributeName="opacity" values="0.2;1;0.2" dur="2s" begin="0.6s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <text x="170" y="617" font-family="Segoe UI,Arial" font-size="18" fill="#b9b2a8">Local Wi-Fi • Local server • Instant access</text>
+</svg>

@@ -1,0 +1,63 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="520" viewBox="0 0 1400 520" role="img" aria-label="Animated connection flow">
+  <defs>
+    <style>
+      .t{font:600 20px 'Segoe UI',Arial,sans-serif; fill:#f3efe8;}
+      .s{font:400 15px 'Segoe UI',Arial,sans-serif; fill:#b8b2a8;}
+      .cap{font:600 14px 'Segoe UI',Arial,sans-serif; fill:#d8c7a2; letter-spacing:2px;}
+    </style>
+  </defs>
+  <rect width="1400" height="520" fill="#141312"/>
+  <text x="70" y="70" class="cap">HOW IT REACHES PASSENGERS</text>
+  <text x="70" y="115" font-family="Georgia,serif" font-size="44" fill="#f5efe6">Connect. Open. Enjoy.</text>
+
+  <!-- boxes -->
+  <g transform="translate(70 180)">
+    <rect rx="4" width="280" height="180" fill="#1b1a18" stroke="#3a3733"/>
+    <text x="30" y="55" class="t">Passenger phone</text>
+    <text x="30" y="85" class="s">Any modern browser</text>
+    <text x="30" y="110" class="s">No app install</text>
+    <text x="30" y="135" class="s">No login</text>
+  </g>
+  <g transform="translate(560 180)">
+    <rect rx="4" width="280" height="180" fill="#1b1a18" stroke="#c8a45d" stroke-opacity="0.5"/>
+    <text x="30" y="55" class="t">Local Wi-Fi + Server</text>
+    <text x="30" y="85" class="s">Python server on laptop/device</text>
+    <text x="30" y="110" class="s">Port 8000</text>
+    <text x="30" y="135" class="s">Offline local network</text>
+  </g>
+  <g transform="translate(1050 180)">
+    <rect rx="4" width="280" height="180" fill="#1b1a18" stroke="#3a3733"/>
+    <text x="30" y="55" class="t">Portal content</text>
+    <text x="30" y="85" class="s">Audio • News • Games • Videos</text>
+    <text x="30" y="110" class="s">Served locally</text>
+    <text x="30" y="135" class="s">Instant access</text>
+  </g>
+
+  <!-- connectors -->
+  <line x1="350" y1="270" x2="560" y2="270" stroke="#6f6a60" stroke-width="2"/>
+  <line x1="840" y1="270" x2="1050" y2="270" stroke="#6f6a60" stroke-width="2"/>
+
+  <!-- moving dots -->
+  <circle r="7" fill="#c8a45d">
+    <animate attributeName="cx" values="350;560;350" dur="2.4s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="270;270;270" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+  <circle r="5" fill="#e3c98b">
+    <animate attributeName="cx" values="350;560;350" dur="2.4s" begin="0.6s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="270;270;270" dur="2.4s" begin="0.6s" repeatCount="indefinite"/>
+  </circle>
+  <circle r="7" fill="#c8a45d">
+    <animate attributeName="cx" values="840;1050;840" dur="2.4s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="270;270;270" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+  <circle r="5" fill="#e3c98b">
+    <animate attributeName="cx" values="840;1050;840" dur="2.4s" begin="0.6s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="270;270;270" dur="2.4s" begin="0.6s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- bottom labels -->
+  <text x="390" y="250" class="s">Wi-Fi</text>
+  <text x="900" y="250" class="s">HTTP</text>
+
+  <text x="70" y="440" font-family="Segoe UI,Arial" font-size="18" fill="#b9b2a8">Animated flow: passenger device connects to local Wi-Fi, requests the portal, and receives local content instantly.</text>
+</svg>
